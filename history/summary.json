@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 135,
-    "timeDay": 105,
-    "timeWeek": 94,
-    "timeMonth": 91,
+    "timeDay": 92,
+    "timeWeek": 92,
+    "timeMonth": 92,
     "timeYear": 109,
     "dailyMinutesDown": {
       "2025-12-24": 23,
@@ -35,10 +35,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 194,
-    "timeDay": 169,
-    "timeWeek": 201,
+    "timeDay": 69,
+    "timeWeek": 187,
     "timeMonth": 193,
-    "timeYear": 189,
+    "timeYear": 188,
     "dailyMinutesDown": {}
   },
   {
@@ -52,10 +52,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 272,
-    "timeDay": 235,
-    "timeWeek": 240,
-    "timeMonth": 252,
+    "time": 271,
+    "timeDay": 65,
+    "timeWeek": 213,
+    "timeMonth": 243,
     "timeYear": 263,
     "dailyMinutesDown": {}
   },
@@ -65,7 +65,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/iabalear.com.ico",
     "slug": "iabalear-com",
     "status": "down",
-    "uptime": "47.95%",
+    "uptime": "47.92%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -76,7 +76,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-22": 331,
+      "2026-12-23": 285,
+      "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
@@ -439,8 +440,7 @@
       "2025-12-27": 1440,
       "2025-12-26": 1440,
       "2025-12-25": 1440,
-      "2025-12-24": 1440,
-      "2025-12-23": 1440
+      "2025-12-24": 1440
     }
   },
   {
@@ -454,11 +454,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.44%",
-    "time": 1016,
-    "timeDay": 1200,
-    "timeWeek": 1217,
-    "timeMonth": 1208,
-    "timeYear": 1087,
+    "time": 1018,
+    "timeDay": 1294,
+    "timeWeek": 1257,
+    "timeMonth": 1215,
+    "timeYear": 1089,
     "dailyMinutesDown": {
       "2026-02-04": 216,
       "2026-06-17": 234,
