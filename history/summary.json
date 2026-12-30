@@ -10,10 +10,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
-    "time": 134,
-    "timeDay": 80,
-    "timeWeek": 97,
-    "timeMonth": 96,
+    "time": 135,
+    "timeDay": 86,
+    "timeWeek": 96,
+    "timeMonth": 94,
     "timeYear": 109,
     "dailyMinutesDown": {
       "2026-04-11": 50,
@@ -34,10 +34,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 193,
-    "timeDay": 124,
-    "timeWeek": 198,
-    "timeMonth": 201,
-    "timeYear": 186,
+    "timeDay": 264,
+    "timeWeek": 226,
+    "timeMonth": 203,
+    "timeYear": 187,
     "dailyMinutesDown": {}
   },
   {
@@ -51,11 +51,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 271,
-    "timeDay": 307,
-    "timeWeek": 214,
-    "timeMonth": 240,
-    "timeYear": 261,
+    "time": 270,
+    "timeDay": 181,
+    "timeWeek": 230,
+    "timeMonth": 236,
+    "timeYear": 260,
     "dailyMinutesDown": {}
   },
   {
@@ -64,7 +64,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/iabalear.com.ico",
     "slug": "iabalear-com",
     "status": "down",
-    "uptime": "47.76%",
+    "uptime": "47.73%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -75,7 +75,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-29": 353,
+      "2026-12-30": 294,
+      "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
@@ -438,8 +439,7 @@
       "2026-01-03": 1440,
       "2026-01-02": 1440,
       "2026-01-01": 1440,
-      "2025-12-31": 1440,
-      "2025-12-30": 1440
+      "2025-12-31": 1440
     }
   },
   {
@@ -453,11 +453,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.44%",
-    "time": 1024,
-    "timeDay": 955,
-    "timeWeek": 1319,
-    "timeMonth": 1252,
-    "timeYear": 1098,
+    "time": 1025,
+    "timeDay": 1326,
+    "timeWeek": 1324,
+    "timeMonth": 1256,
+    "timeYear": 1100,
     "dailyMinutesDown": {
       "2026-02-04": 216,
       "2026-06-17": 234,
